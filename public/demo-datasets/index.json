@@ -1,0 +1,82 @@
+﻿[
+    {
+        "id":  "public-demo-1",
+        "title":  "Демо набор 1",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-01.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-2",
+        "title":  "Демо набор 2",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-02.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-3",
+        "title":  "Демо набор 3",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-03.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-4",
+        "title":  "Демо набор 4",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-04.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-5",
+        "title":  "Демо набор 5",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-05.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-6",
+        "title":  "Демо набор 6",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-06.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-7",
+        "title":  "Демо набор 7",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-07.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-8",
+        "title":  "Демо набор 8",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-08.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-9",
+        "title":  "Демо набор 9",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-09.csv",
+        "rowCount":  48,
+        "source":  "public"
+    },
+    {
+        "id":  "public-demo-10",
+        "title":  "Демо набор 10",
+        "description":  "Набор на основе test-data.csv с небольшими смещениями показателей для проверки фильтрации, графиков и сортировки.",
+        "file":  "/demo-datasets/demo-10.csv",
+        "rowCount":  48,
+        "source":  "public"
+    }
+]
